@@ -7,12 +7,12 @@ import { selectActiveCategory } from "../../features/projects/projectSelectors";
 
 const categories = [
   "All",
+  "Full Stack",
   "React",
-  "Java",
-  "Bootstrap",
-  "Java Script",
   "Spring Boot",
-  "Full Stack"
+  "JavaScript",
+  "Bootstrap",
+  "HTML & CSS"
 ];
 
 function ProjectFilter() {

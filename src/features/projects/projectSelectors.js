@@ -14,8 +14,7 @@ export const selectFilteredProjects = (state) => {
     return projects;
   }
 
-  return projects.filter(
-    (project) =>
-      project.category === activeCategory
+  return projects.filter((project) =>
+    project.categories.includes(activeCategory)
   );
 };

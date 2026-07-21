@@ -10,7 +10,11 @@ const projectsData = [
   {
     id: 1,
     title: "School Management System",
-    category: "Full Stack",
+    categories: [
+      "Full Stack",
+      "React",
+      "Spring Boot"
+    ],
     image: schoolImage,
     description:
       "Student Management System using Spring Boot and React.",
@@ -34,7 +38,9 @@ const projectsData = [
   {
     id: 2,
     title: "Movie Emplorer Application",
-    category: "React",
+    categories: [
+      "React"
+    ],
     image: movieImage,
     description:
       "Responsive movie browsing application with Redux state management.",
@@ -58,7 +64,9 @@ const projectsData = [
   {
     id: 3,
     title: "E-Commerce Application",
-    category: "React",
+    categories: [
+      "React"
+    ],
     image: ecommerceImage,
     description:
       "Responsive e-commerce application with Redux Toolkit.",
@@ -83,7 +91,11 @@ const projectsData = [
   {
     id: 4,
     title: "Task Manager Application",
-    category: "Java Script",
+    categories: [
+      "Full Stack",
+      "JavaScript",
+      "Bootstrap"
+    ],
     image: todoImage,
     description:
       "Task Management Application with authentication.",
@@ -101,12 +113,15 @@ const projectsData = [
       "REST API Integration"
     ],
     github: "https://github.com/JayasaiKarthik-G/Personal-Task-Manager-App.git",
-    live: "https://personal-task-manager-app-roan.vercel.app/"
+    live: "https://personal-task-manager-app-seven.vercel.app"
   },
   {
     id: 5,
     title: "Weather Forecast Application",
-    category: "Bootstrap",
+    categories: [
+      "JavaScript",
+      "Bootstrap"
+    ],
     image: weatherImage,
     description:
       "Responsive weather application with real-time forecast data.",
@@ -131,7 +146,9 @@ const projectsData = [
   {
     id: 6,
     title: "Spotify Clone Project",
-    category: "HTML & CSS",
+    categories: [
+      "HTML & CSS"
+    ],
     image: spotifyImage,
     description:
       "Responsive Spotify-inspired music streaming interface.",
